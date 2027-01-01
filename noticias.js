@@ -23,6 +23,14 @@ const misNoticias = [
             "img/blitz2.png",
         ]
     },
+      {
+        "seccion": "chafer",
+        "titulo": "Apertura de la maqueta ferroviaria de CHAFER",
+        "fecha": "26 de Diciembre, 2026",
+        "resumen": "CHAFER abre su maqueta ferroviaria en periodo navideño",
+        "contenido": "El Club Hispalense de Aficionados al Ferrocarril (CHAFER) abrirá al público la Maqueta Ferroviaria, una oportunidad para disfrutar del modelismo ferroviario y conocer de cerca el mundo del tren. Las visitas tendrán lugar los días 26, 27, 29 y 30 de diciembre, y 2 y 3 de enero, en horario de 17:00 a 20:00 horas.",
+        "imagen": "img/maqueta.png",
+    },
      {
         "seccion": "ciclismo",
         "titulo": "Fin de la temporada de triatlón",
