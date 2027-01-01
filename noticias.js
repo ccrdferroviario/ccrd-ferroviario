@@ -1,4 +1,12 @@
 const misNoticias = [
+    {
+        "seccion": "ajedrez",
+        "titulo": "I Torneo de ajedrez Blitz",
+        "fecha": "26 de Diciembre, 2026",
+        "resumen": "Gran éxito en la última etapa del circuito urbano de ajedrez en la sede del CCRD Ferroviario",
+        "contenido": "El pasado 26 de diciembre se celebró la octava y última etapa del IV Circuito Urbano de Ajedrez en la sede del Centro Cultural con la participación de más de 40 jugadores de distintos clubes. La competición puso el broche final a esta edición que ha contado con la colaboración de 64jaques.com, el CDC Tussam y Nayade Tapas y Vinos, además del CCRD Ferroviario. El vencedor fue Jesús Muñoz García, con 6,5 puntos, seguido de Alberto Daza García, del Tussam, con 6 puntos, y David Ferrusola López, también del Tussam, con 5,5 puntos.         ",
+        "imagen": "img/blitz.png"
+    },
      {
         "seccion": "ciclismo",
         "titulo": "Fin de la temporada de triatlón",
