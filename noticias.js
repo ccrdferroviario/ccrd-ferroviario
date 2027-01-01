@@ -24,7 +24,7 @@ const misNoticias = [
         ]
     },
       {
-        "seccion": "chafer",
+        "seccion": "modelismo ferroviario",
         "titulo": "Apertura de la maqueta ferroviaria de CHAFER",
         "fecha": "26 de Diciembre, 2026",
         "resumen": "CHAFER abre su maqueta ferroviaria en periodo navideño",
