@@ -1,4 +1,16 @@
 const misNoticias = [
+     {
+        "seccion": "atletismo",
+        "titulo": "Nueva edición de la San Silvestre Ferroviaria",
+        "fecha": "31 de Diciembre, 2026",
+        "resumen": "La sección de atletismo despide el año con su popular San Silvestre Ferroviaria",
+        "contenido": "En la mañana de hoy la sección de atletismo ha celebrado su tradicional San Silvestre Ferroviaria, una carrera no competitiva de 5 kilómetros en el Parque del Alamillo. Tras la prueba, los participantes se reunieron en la sede del club para la entrega de trofeos de la temporada anterior y compartir un pequeño ágape, poniendo el broche deportivo y festivo al año.",
+        "imagen": "img/sansil.png",
+        "galeria": [
+            "img/sansil1.png",
+            "img/sansil2.png",
+        ]
+    },
     {
         "seccion": "ajedrez",
         "titulo": "I Torneo de ajedrez Blitz",
